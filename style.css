@@ -1870,7 +1870,7 @@ html, body {
    ========================================================= */
 .hero-photo {
   background-image: url("couple-hero-clear.jpg") !important;
-  background-position: center 38% !important;
+  background-position: 70% 38% !important;
   background-size: cover !important;
   transform: scale(1.01) !important;
   filter: none !important;
@@ -1889,7 +1889,7 @@ html, body {
 @media (max-width:800px) {
   .hero-photo {
     background-image: url("couple-hero-clear.jpg") !important;
-    background-position: center 55% !important;
+    background-position: 70% 34% !important;
     background-size: cover !important;
   }
 
