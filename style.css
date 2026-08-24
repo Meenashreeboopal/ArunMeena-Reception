@@ -1889,7 +1889,7 @@ html, body {
 @media (max-width:800px) {
   .hero-photo {
     background-image: url("couple-hero-clear.jpg") !important;
-    background-position: center 34% !important;
+    background-position: center 55% !important;
     background-size: cover !important;
   }
 
